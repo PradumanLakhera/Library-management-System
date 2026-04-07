@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📚 My Library</h1>
+
+    <div class="input-group">
+        <input type="text" id="title" placeholder="Book Title">
+        <input type="text" id="author" placeholder="Author">
+    </div>
+
+    <button class="add-btn" onclick="addBook()">Add Book</button>
+
+    <input type="text" id="search" placeholder="Search books..." onkeyup="searchBooks()">
+
+    <ul id="bookList"></ul>
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
